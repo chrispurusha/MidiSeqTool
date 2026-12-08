@@ -18,7 +18,7 @@ One of a family that shares [SynthLib](https://github.com/chrispurusha/SynthLib)
 plug-in wrappers:
 
 - **G2-Edit** - editor for the Nord G2, and the G2Alike plug-in
-- **SynthEdit** - generic multi-synth editor
+- **SynthPatchLibEdit** - generic multi-synth editor
 - **EmuUtility** - E-mu EOS sampler utility
 - **GenBridge** - bridges any CoreAudio device into a DAW
 - **MidiSyncTool** - MIDI clock from the host's timeline; this project started from its skeleton
