@@ -23,3 +23,4 @@ General
 - Generators to try: echo/continuation, call and response, fills, euclidean and Markov patterns from nothing
 - Call and response (design §9.4): phrase end by rest or by bar count, an answer transformed from the call under Similarity/Length/Density/Register
 - Melodic step generator (design §10): root + 12-note mask (presets, or learned), range, 303-style steps (gate/accent/slide/octave), Generate and Modify, seeded
+- Undo and redo (owner 2026-12-14: every app and plug-in needs them): learnt parts and settings, through SynthLib's shared stack when built (SynthLib `TODO.md`); G2Alike's `undo.c` is the model
